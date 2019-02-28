@@ -1,3 +1,5 @@
+* We will use [React](https://reactjs.org/) as the view layer.
+* We follow the idea laid out in this [blog post](https://medium.com/@dan_abramov/smart-and-dumb-components-7ca2f9a7c7d0).
 * Make Custom Hook returns `Object` to not be confuse with `useState` which return an `Array`.
 * Create small component, if a component becomes too big: split it, add custom hooks or move the business logic to models. Even if you think your logic cannot be reused, it makes testing easier.
 * Use `PropTypes` on every component receiving `props`.
